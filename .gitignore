@@ -1,0 +1,30 @@
+# BLOCK large model files
+*.pth
+*.pt
+*.onnx
+*.pkl
+*.h5
+*.model
+
+# BLOCK audio/dataset files
+*.wav
+*.mp3
+*.zip
+
+# BLOCK generated content
+generated_samples/
+real_tts_samples/
+tacotron2_output/
+day12_real_tts_output/
+
+# BLOCK TTS models
+tacotron2_models/
+tts_models/
+
+# KEEP these small files
+!*.csv
+!*.json
+!*.txt
+!*.py
+!*.ipynb
+!*.md

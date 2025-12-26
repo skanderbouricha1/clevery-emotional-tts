@@ -1,0 +1,66 @@
+{
+  "emotion_prosody_map": {
+    "neutral": {
+      "pitch": 150,
+      "pitch_range": 30,
+      "rate": 180,
+      "volume": 0.7,
+      "pause_duration": 0.1
+    },
+    "calm": {
+      "pitch": 140,
+      "pitch_range": 20,
+      "rate": 160,
+      "volume": 0.6,
+      "pause_duration": 0.15
+    },
+    "happy": {
+      "pitch": 180,
+      "pitch_range": 50,
+      "rate": 220,
+      "volume": 0.8,
+      "pause_duration": 0.05
+    },
+    "sad": {
+      "pitch": 120,
+      "pitch_range": 15,
+      "rate": 140,
+      "volume": 0.5,
+      "pause_duration": 0.2
+    },
+    "angry": {
+      "pitch": 200,
+      "pitch_range": 80,
+      "rate": 250,
+      "volume": 0.9,
+      "pause_duration": 0.08
+    },
+    "fearful": {
+      "pitch": 220,
+      "pitch_range": 100,
+      "rate": 280,
+      "volume": 0.85,
+      "pause_duration": 0.12
+    },
+    "disgust": {
+      "pitch": 130,
+      "pitch_range": 40,
+      "rate": 190,
+      "volume": 0.65,
+      "pause_duration": 0.18
+    },
+    "surprised": {
+      "pitch": 190,
+      "pitch_range": 70,
+      "rate": 230,
+      "volume": 0.88,
+      "pause_duration": 0.07
+    }
+  },
+  "audio_model": "enhanced_cnn_79.5.h5",
+  "text_model": "text_model.h5",
+  "tts_backend": "gTTS",
+  "created_date": "2025-12-24T11:14:46.711217",
+  "project": "Clevery Training Tunis - Emotional TTS AI",
+  "ensemble_accuracy": 0.9479
+}

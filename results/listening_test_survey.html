@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emotional TTS Listening Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        .sample { margin: 20px 0; padding: 15px; border: 1px solid #ddd; border-radius: 5px; }
+        audio { width: 100%; margin: 10px 0; }
+        .rating { margin: 10px 0; }
+        label { display: inline-block; margin-right: 15px; }
+        textarea { width: 100%; height: 60px; margin: 10px 0; }
+        button { background-color: #4CAF50; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #45a049; }
+        .emotion-tag { display: inline-block; padding: 2px 8px; border-radius: 3px; margin-left: 10px; font-size: 0.9em; }
+        .neutral { background-color: #f0f0f0; }
+        .calm { background-color: #e3f2fd; }
+        .happy { background-color: #e8f5e9; }
+        .sad { background-color: #f3e5f5; }
+        .angry { background-color: #ffebee; }
+        .fearful { background-color: #fff3e0; }
+        .disgust { background-color: #e8f5e9; }
+        .surprised { background-color: #fff8e1; }
+    </style>
+</head>
+<body>
+    <h1>Emotional TTS System Listening Test</h1>
+    <p>Please listen to each audio sample and rate its emotional authenticity and quality.</p>
+
+    <form id="surveyForm">
+
+        <div class="sample">
+            <h3>Sample 1: <span class="emotion-tag angry">Target: ANGRY</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/angry_122300_sample_1.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey angry emotion?</p>
+                <label><input type="radio" name="accuracy_0" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_0" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_0" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_0" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_0" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_0" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_0" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_0" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_0" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_0" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_0">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_0" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <div class="sample">
+            <h3>Sample 2: <span class="emotion-tag angry">Target: ANGRY</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/angry_122300_sample_2.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey angry emotion?</p>
+                <label><input type="radio" name="accuracy_1" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_1" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_1" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_1" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_1" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_1" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_1" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_1" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_1" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_1" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_1">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_1" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <div class="sample">
+            <h3>Sample 3: <span class="emotion-tag angry">Target: ANGRY</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/angry_122300_sample_3.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey angry emotion?</p>
+                <label><input type="radio" name="accuracy_2" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_2" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_2" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_2" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_2" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_2" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_2" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_2" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_2" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_2" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_2">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_2" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <div class="sample">
+            <h3>Sample 4: <span class="emotion-tag calm">Target: CALM</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/calm_122259_sample_1.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey calm emotion?</p>
+                <label><input type="radio" name="accuracy_3" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_3" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_3" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_3" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_3" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_3" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_3" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_3" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_3" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_3" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_3">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_3" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <div class="sample">
+            <h3>Sample 5: <span class="emotion-tag calm">Target: CALM</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/calm_122259_sample_2.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey calm emotion?</p>
+                <label><input type="radio" name="accuracy_4" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_4" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_4" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_4" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_4" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_4" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_4" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_4" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_4" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_4" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_4">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_4" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <div class="sample">
+            <h3>Sample 6: <span class="emotion-tag calm">Target: CALM</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/calm_122259_sample_3.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey calm emotion?</p>
+                <label><input type="radio" name="accuracy_5" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_5" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_5" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_5" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_5" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_5" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_5" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_5" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_5" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_5" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_5">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_5" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <div class="sample">
+            <h3>Sample 7: <span class="emotion-tag disgust">Target: DISGUST</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/disgust_122300_sample_1.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey disgust emotion?</p>
+                <label><input type="radio" name="accuracy_6" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_6" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_6" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_6" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_6" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_6" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_6" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_6" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_6" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_6" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_6">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_6" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <div class="sample">
+            <h3>Sample 8: <span class="emotion-tag disgust">Target: DISGUST</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/disgust_122300_sample_2.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey disgust emotion?</p>
+                <label><input type="radio" name="accuracy_7" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_7" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_7" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_7" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_7" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_7" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_7" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_7" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_7" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_7" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_7">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_7" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <div class="sample">
+            <h3>Sample 9: <span class="emotion-tag disgust">Target: DISGUST</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/disgust_122300_sample_3.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey disgust emotion?</p>
+                <label><input type="radio" name="accuracy_8" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_8" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_8" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_8" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_8" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_8" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_8" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_8" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_8" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_8" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_8">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_8" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <div class="sample">
+            <h3>Sample 10: <span class="emotion-tag fearful">Target: FEARFUL</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/fearful_122300_sample_1.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey fearful emotion?</p>
+                <label><input type="radio" name="accuracy_9" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_9" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_9" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_9" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_9" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_9" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_9" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_9" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_9" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_9" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_9">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_9" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <div class="sample">
+            <h3>Sample 11: <span class="emotion-tag fearful">Target: FEARFUL</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/fearful_122300_sample_2.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey fearful emotion?</p>
+                <label><input type="radio" name="accuracy_10" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_10" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_10" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_10" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_10" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_10" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_10" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_10" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_10" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_10" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_10">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_10" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <div class="sample">
+            <h3>Sample 12: <span class="emotion-tag fearful">Target: FEARFUL</span></h3>
+            <audio controls>
+                <source src="C:/Users/skand/clevery1/generated_samples/fearful_122300_sample_3.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+
+            <div class="rating">
+                <p>How accurately does this sample convey fearful emotion?</p>
+                <label><input type="radio" name="accuracy_11" value="1" required> 1 (Not at all)</label>
+                <label><input type="radio" name="accuracy_11" value="2"> 2</label>
+                <label><input type="radio" name="accuracy_11" value="3"> 3</label>
+                <label><input type="radio" name="accuracy_11" value="4"> 4</label>
+                <label><input type="radio" name="accuracy_11" value="5"> 5 (Perfectly)</label>
+            </div>
+
+            <div class="rating">
+                <p>Audio Naturalness:</p>
+                <label><input type="radio" name="naturalness_11" value="1" required> 1 (Robotic)</label>
+                <label><input type="radio" name="naturalness_11" value="2"> 2</label>
+                <label><input type="radio" name="naturalness_11" value="3"> 3</label>
+                <label><input type="radio" name="naturalness_11" value="4"> 4</label>
+                <label><input type="radio" name="naturalness_11" value="5"> 5 (Human-like)</label>
+            </div>
+
+            <p>What emotion did you actually hear? (Optional)</p>
+            <select name="heard_emotion_11">
+                <option value="">Select emotion...</option>
+                <option value="neutral">Neutral</option>
+                <option value="calm">Calm</option>
+                <option value="happy">Happy</option>
+                <option value="sad">Sad</option>
+                <option value="angry">Angry</option>
+                <option value="fearful">Fearful</option>
+                <option value="disgust">Disgust</option>
+                <option value="surprised">Surprised</option>
+            </select>
+
+            <p>Additional comments:</p>
+            <textarea name="comments_11" placeholder="Any observations about this sample..."></textarea>
+        </div>
+        <hr>
+        
+        <h2>Overall Feedback</h2>
+        <p>General comments about the emotional TTS system:</p>
+        <textarea name="overall_feedback" placeholder="Your overall impressions..." rows="4"></textarea>
+
+        <br><br>
+        <button type="submit">Submit Survey</button>
+    </form>
+
+    <script>
+        document.getElementById('surveyForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for completing the survey! Results would be saved to server in a real implementation.');
+            // In production: Send data to server
+            // fetch('/save-survey', {method: 'POST', body: new FormData(this)});
+        });
+    </script>
+</body>
+</html>

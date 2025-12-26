@@ -1,0 +1,9 @@
+target,predicted,confidence,correct,file,duration
+happy,neutral,0.6023318392026737,False,fixed_happy_132.wav,3.0
+sad,neutral,0.5010584618002522,False,fixed_sad_873.wav,3.7499773242630385
+angry,neutral,0.4312793706812703,False,fixed_angry_612.wav,3.0
+fearful,neutral,0.6045998192756046,False,fixed_fearful_396.wav,3.0
+calm,neutral,0.6725932151075384,False,fixed_calm_856.wav,3.3333333333333335
+disgust,neutral,0.4863356645148654,False,fixed_disgust_68.wav,3.1578684807256234
+surprised,neutral,0.5672526857140512,False,fixed_surprised_349.wav,3.0
+neutral,neutral,0.8305327208007354,True,fixed_neutral_419.wav,3.0

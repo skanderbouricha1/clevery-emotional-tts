@@ -1,0 +1,9 @@
+target,predicted,confidence,correct,file,duration
+happy,disgust,0.15336135,False,tacotron2_happy_886.wav,1.1249886621315193
+sad,disgust,0.15336026,False,tacotron2_sad_881.wav,1.1764625850340136
+angry,disgust,0.15336132,False,tacotron2_angry_220.wav,1.0
+fearful,disgust,0.15336086,False,tacotron2_fearful_831.wav,0.8749659863945578
+calm,disgust,0.15336078,False,tacotron2_calm_574.wav,0.9721541950113378
+disgust,disgust,0.15336104,True,tacotron2_disgust_855.wav,0.9209977324263039
+surprised,disgust,0.1533624,False,tacotron2_surprised_687.wav,1.1249886621315193
+neutral,disgust,0.15336135,False,tacotron2_neutral_77.wav,1.0

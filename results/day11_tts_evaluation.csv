@@ -1,0 +1,9 @@
+target_emotion,predicted_emotion,confidence,text,file
+neutral,calm,0.14959922432899475,I am feeling completely neutra...,neutral_7783.wav
+calm,sad,0.17784132063388824,Take a deep breath and find yo...,calm_19.wav
+happy,neutral,0.16260352730751038,This is absolutely wonderful n...,happy_177.wav
+sad,sad,0.1845030039548874,Everything feels so heavy and ...,sad_4507.wav
+angry,disgust,0.16217271983623505,I cannot believe you would do ...,angry_4741.wav
+fearful,disgust,0.15531213581562042,Something doesn't feel right a...,fearful_2238.wav
+disgust,surprised,0.15658381581306458,That is absolutely disgusting ...,disgust_4741.wav
+surprised,disgust,0.1621244251728058,Oh my goodness I was not expec...,surprised_3421.wav
